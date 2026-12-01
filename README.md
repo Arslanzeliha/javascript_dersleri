@@ -1,2 +1,2 @@
 # javascript_dersleri
-![Uploading image.png…]()
+Javascript kursu çalışmaları
